@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "СНЕЖИНКА",
+  "short_name": "Снежинка",
+  "description": "A private, customisable food and hydration journal.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F2F0",
+  "theme_color": "#10285C",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
