@@ -20,12 +20,12 @@ From the project folder, run `python3 -m http.server 8000` and open `http://loca
 - Water tracking in millilitres, with a quick 250 ml button and editable total.
 - Custom wallpaper from the camera roll; custom accent; light and winter-dusk themes; font presets or uploaded TTF/OTF/WOFF/WOFF2; in-app badge and navigation options.
 - Reorder or hide dashboard widgets; optional calorie visibility and personal reference values. No default calorie target.
-- A white cat named Снежок, renameable, with collar options and independent affection interactions. Collect six decorative stickers without any calorie or logging requirements.
+- Natasha (Наташа), an original illustrated matryoshka companion, with 20 rotating bilingual Russian/English pep talks and four illustrated outfits. Her encouragement is independent of calorie intake, goals and logging. Collect twelve decorative stickers without any nutrition requirements. The wardrobe unlocks at 0, 1, 3 and 7 optional self-reported daily nutrition intentions. No calorie thresholds, streaks or required food logging; outfits stay unlocked. Existing diary backups are compatible.
 - Local browser storage (IndexedDB, with localStorage fallback), JSON export/import, and an offline app shell after first successful online load.
 
 ## Limitations and privacy
 
-- Nutrition values are entered manually; no barcode lookup, AI estimation, or food database is connected. Photos are resized and stored locally; HEIC decoding depends on browser support (JPEG/PNG recommended).
+- Manual nutrition entry and optional USDA FoodData Central name search and Open Food Facts typed barcode lookup are supported. Live lookups need internet access and may be limited by provider availability, API quotas, or missing data. USDA uses DEMO_KEY or your own session-only key. No camera barcode scanning or AI estimation. Photos are resized and stored locally; HEIC decoding depends on browser support (JPEG/PNG recommended).
 - The public GitHub repository contains the app code and generic icons, not your personal entries. Your diary data is stored on your device, not uploaded by this app. The host still receives ordinary page requests. Do not commit private backups or images to GitHub.
 - Browser data can be lost when clearing website data, removing the app, changing devices or under storage pressure. Export backups regularly from Studio and keep them private. Safari and installed web app storage can differ; start logging in the installed app. There is no cross-device sync or encryption of exported backups.
 - Native Apple Health integration, App Store distribution, native iOS widgets and live activities are not implemented.
